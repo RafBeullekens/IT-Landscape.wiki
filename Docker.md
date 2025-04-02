@@ -19,6 +19,3 @@ Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betro
 
 ## En dan is het nu tijd om Docker echt te beginnen gebruiken!
 In het volgende hoofdstuk zal ik je leren hoe je Docker installeert zodat je aan de slag kunt gaan met Docker!
-***
-
-***
