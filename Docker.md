@@ -38,11 +38,18 @@ Wanneer het klaar is zal je je computer even moeten herstarten.
 
 Nu is Docker Desktop gedownload, nog even en je kan Docker echt beginnen te gebruiken.
 
-Accepteer de voorwaarden, en kies voor de aanbevolen instellingen. En ten slotte, log in of maak een account.
+Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 
 ![Screenshot 2025-04-02 235036](https://github.com/user-attachments/assets/46586e88-7f54-4b66-9e72-0a3fb3891ab5)
 
 ![Screenshot 2025-04-02 235116](https://github.com/user-attachments/assets/38f49cb4-5125-4379-9b11-08cd8e647fae)
+
+
+# 3. Docker gebruiken
+## Je eerste commando.
+Nu dat Docker helemaal klaar is om te gebruiken is het tijd je eerste commando uit te voeren
+
+
 
 
 
