@@ -3,7 +3,8 @@
 ## Wat is Docker
 Docker is een programma dat helpt om apps makkelijk en snel te laten draaien op verschillende computers.
 
-Dit doet Docker door middel van containers. Een container houdt alle bestanden en instellingen bij die een programma nodig heeft om te kunnen werken. Dus wanneer iemand die Docker container download zullen ze alles wat ze nodig hebben voor de app werkende te krijgen in 1 file hebben.
+Dit doet Docker door middel van containers. Een container houdt alle bestanden en instellingen bij die een programma nodig heeft om te kunnen werken. 
+Dus wanneer iemand die Docker container download zullen ze alles wat ze nodig hebben voor de app werkende te krijgen in 1 file hebben.
 
 
 ## Waarom zou je Docker gebruiken?
