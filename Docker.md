@@ -32,7 +32,10 @@ Wanneer je de installer hebt geopent klik ok "Ok".
 
 En dan wacht je tot het programma klaar is met de installatie, dit kan eventjes duren.
 
-![Screenshot 2025-04-02 234340](https://github.com/user-attachments/assets/5c19c2d4-2358-47da-8c1d-cc90ce3a0f75)
+Wanneer het klaar is zal je je computer even moeten herstarten.
+
+![Screenshot 2025-04-02 234623](https://github.com/user-attachments/assets/c7ad7da1-cf3e-47ef-838b-779df8c2b341)
+
 
 
 
