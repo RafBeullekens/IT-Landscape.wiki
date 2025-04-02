@@ -26,7 +26,7 @@ Open de installer wanneer deze klaar is met downloaden.
 
 ![Screenshot 2025-04-02 233905](https://github.com/user-attachments/assets/dc3fff08-d6fc-4a64-9ddd-9495150b370c)
 
-Wanneer je de installer hebt geopent klik ok "Ok".
+Wanneer je de installer hebt geopent klik op "Ok".
 
 ![Screenshot 2025-04-02 234248](https://github.com/user-attachments/assets/1c01c012-28a8-41ec-9cb9-44ec04534311)
 
@@ -36,7 +36,13 @@ Wanneer het klaar is zal je je computer even moeten herstarten.
 
 ![Screenshot 2025-04-02 234623](https://github.com/user-attachments/assets/c7ad7da1-cf3e-47ef-838b-779df8c2b341)
 
+Nu is Docker Desktop gedownload, nog even en je kan Docker echt beginnen te gebruiken.
 
+Accepteer de voorwaarden, en kies voor de aanbevolen instellingen. En ten slotte, log in of maak een account.
+
+![Screenshot 2025-04-02 235036](https://github.com/user-attachments/assets/46586e88-7f54-4b66-9e72-0a3fb3891ab5)
+
+![Screenshot 2025-04-02 235116](https://github.com/user-attachments/assets/38f49cb4-5125-4379-9b11-08cd8e647fae)
 
 
 
