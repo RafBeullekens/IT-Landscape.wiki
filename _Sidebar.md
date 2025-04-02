@@ -1,7 +1,7 @@
 # Begin
 [Home pagina](https://github.com/RafBeullekens/IT-Landscape/wiki)
 
-# Inleiding
+# Inleiding tot Docker
 [Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/Inleiding-tot-Docker)
 
 # Installatie
