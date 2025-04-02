@@ -1,6 +1,6 @@
 
 ***
-# Inleiding tot Docker
+# 1. Inleiding tot Docker
 
 ## Wat is Docker
 Docker is een programma dat helpt om apps makkelijk en snel te laten draaien op verschillende computers.
@@ -17,4 +17,4 @@ Maar ook voor developers is het handig. Als je als teeam ergens aan moet werken 
 Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te maken, gebruiken en delen.
 
 
-# En dan is het nu tijd om Docker te installeren
+# 2. En dan is het nu tijd om Docker te installeren
