@@ -1,6 +1,7 @@
 
 ***
 # 1. Inleiding tot Docker
+![Docker-logo](https://github.com/user-attachments/assets/62b6a407-83ca-4c19-904d-2d0dab661390)
 
 ## Wat is Docker
 Docker is een programma dat helpt om apps makkelijk en snel te laten draaien op verschillende computers.
