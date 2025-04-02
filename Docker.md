@@ -22,4 +22,6 @@ Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betro
 Via deze [link](https://www.docker.com/products/docker-desktop/) kom je op de download pagina voor Docker Desktop.
 Ga naar de "Download Docker Desktop" knop en kies de optie voor jouw bestuuringssysteem.
 
+Open de installer wanneer deze klaar is met downloaden.
+
 ![Screenshot 2025-04-02 233905](https://github.com/user-attachments/assets/dc3fff08-d6fc-4a64-9ddd-9495150b370c)
