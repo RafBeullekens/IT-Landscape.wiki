@@ -9,10 +9,7 @@ Docker maakt het veel makkelijker om jouw app met andere te delen. Niemand hoeft
 
 Maar ook voor developers is het handig. Als je als teeam ergens aan moet werken dan zorgt Docker ervoor dat je allemaal met dezelfde setup werkt.
 
-Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te ontwikkelen, gebruiken en delen.
-
-## Waarvoor wordt Docker nu eigenlijk gebruikt?
-loremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremloremlorem
+Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te maken, gebruiken en delen.
 
 ## En dan is het nu tijd om Docker echt te beginnen gebruiken!
 In het volgende hoofdstuk zal ik je leren hoe je Docker installeert zodat je aan de slag kunt gaan met Docker!
