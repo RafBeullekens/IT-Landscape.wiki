@@ -28,9 +28,10 @@ Open de installer wanneer deze klaar is met downloaden.
 
 Wanneer je de installer hebt geopent klik ok "Ok".
 
+![Screenshot 2025-04-02 234248](https://github.com/user-attachments/assets/1c01c012-28a8-41ec-9cb9-44ec04534311)
+
 En dan wacht je tot het programma klaar is met de installatie, dit kan eventjes duren.
 
-![Screenshot 2025-04-02 234248](https://github.com/user-attachments/assets/1c01c012-28a8-41ec-9cb9-44ec04534311)
 ![Screenshot 2025-04-02 234340](https://github.com/user-attachments/assets/5c19c2d4-2358-47da-8c1d-cc90ce3a0f75)
 
 
