@@ -1,1 +1,1 @@
-[Docker Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker-Wiki)
+[Docker Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/Inleiding-tot-Docker)
