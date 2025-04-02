@@ -46,8 +46,11 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 
 
 # 3. Docker gebruiken
-## Je eerste commando.
-Nu dat Docker helemaal klaar is om te gebruiken is het tijd je eerste commando uit te voeren
+## Basiscommando's
+Nu dat Docker helemaal klaar is om te gebruiken is het tijd voor wat basiscommando's to leren.
+Om commando's uit te voeren zal je je terminal moeten openen. Hier zal je dus al de commandos uitvoeren.
+
+### 1. 
 
 
 
