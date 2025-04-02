@@ -17,4 +17,4 @@ Maar ook voor developers is het handig. Als je als teeam ergens aan moet werken 
 Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te maken, gebruiken en delen.
 
 
-# 2. Dan is het nu tijd om Docker te installeren
+# 2. Docker installeren
