@@ -1,1 +1,1 @@
-# Inleiding tot WordPress
+# 1. Inleiding tot WordPress
