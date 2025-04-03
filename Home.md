@@ -5,6 +5,6 @@ Deze wiki dient als een korte handleiding voor het uitleggen, installeren en geb
 * **MongoDB**: Een document-georiënteerde database.
 
 # Over welke zou je meer willen leren?
-* [Docker](https://github.com/RafBeullekens/IT-Landscape/wiki/Inleiding-tot-Docker)
-* [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/Inleiding-tot-Docker)
-* [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/Inleiding-tot-Docker)
+* [Docker](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker)
+* [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)
+* [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MonoDB)
