@@ -1,1 +1,2 @@
-# 1. Inleiding tot MonoDB
+# 1. Inleiding tot MongoDB
+## Wat is MongoDB
