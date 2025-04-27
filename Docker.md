@@ -16,6 +16,12 @@ Maar ook voor developers is het handig. Als je als teeam ergens aan moet werken 
 
 Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te maken, gebruiken en delen.
 
+## De historiek van Docker?
+Docker is ontstaan in 2013 bij een bedrijf genaamd DotCloud. DotCloud was eigenlijk een bedrijf dat cloud diensten aanbood, maar veel van hun klanten bleken hetzelfde probleem te hebben, apps werkten misschien wel op hun computer maar niet op een andere.
+Om dit probleem op te lossen kwam DotCloud met Docker.
+
+In 2013 lanceerde ze officieel Docker 1.0. Docker werd snel heel populair onder developers. Bedrijven merkten ook dat Docker zeer handig was doordat ze sneller nieuwe versies konden maken omdat iedereen met dezelfde file werkten.
+
 
 # 2. Docker installeren
 ## Download Docker Desktop
