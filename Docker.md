@@ -23,7 +23,7 @@ Om dit probleem op te lossen kwam DotCloud met Docker.
 In 2013 lanceerde ze officieel Docker 1.0. Docker werd snel heel populair onder developers. Bedrijven merkten ook dat Docker zeer handig was doordat ze sneller nieuwe versies konden maken omdat iedereen met dezelfde file werkten.
 
 
-
+-------------------------------------------------------------------------------------------------------
 
 
 # 2. Docker installeren
