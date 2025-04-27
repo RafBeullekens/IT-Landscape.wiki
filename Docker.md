@@ -54,6 +54,9 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 ![Screenshot 2025-04-02 235116](https://github.com/user-attachments/assets/38f49cb4-5125-4379-9b11-08cd8e647fae)
 
 
+-----------------------------------------------------------------------------------------------------------
+
+
 # 3. Docker gebruiken
 ## Basiscommando's
 Nu dat Docker helemaal klaar is om te gebruiken is het tijd voor wat basiscommando's to leren.
