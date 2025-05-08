@@ -56,11 +56,9 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 
 -----------------------------------------------------------------------------------------------------------
 
+# 3. Dockerfile
 
-# 3. Docker gebruiken
-## Basiscommando's
-Nu dat Docker helemaal klaar is om te gebruiken is het tijd voor wat basiscommando's to leren.
-Om commando's uit te voeren zal je je terminal moeten openen. Hier zal je dus al de commandos uitvoeren.
+![dockerfile](https://github.com/user-attachments/assets/f6d0d69a-629e-47b9-b3e6-bdf81afd81b0)
 
 ### 1. 
 
