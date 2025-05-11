@@ -56,23 +56,23 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 
 -----------------------------------------------------------------------------------------------------------
 
-# 3. Dockerfile
-## 3.1 Wat is een Dockerfile?
+# 4. Dockerfile
+## 4.1 Wat is een Dockerfile?
 Voordat ik uitleg wat een Dockerfile is zal ik eerst 2 andere concepten uitleggen (zeer kort), een Docker Image en een Docker Container. Het lijkt veel maar het is redelijk simpel.
 
-### 3.1.1 Docker Image
+### 4.1.1 Docker Image
 Een Docker Image is een pakket waar alles in zit om een specifieke applicatie draaiende te krijgen op elk apparaat. Je kan het zien als een doos op je computer waar alles in zit om een app te kunnen draaien, zoals de app zelf, libraries en instellingen."
 
-### 3.1.2 Docker Container
+### 4.1.2 Docker Container
 Een Docker Container is eigenlijk een draaiende Docker Image. Het is alsof je de doos hebt geopend en nu de app die erin zat op hebt gestart in de doos. Je hoeft dus niets extra te downloaden of instellingen te veranderen, want het gebruikt alles wat er in de Image zit.
 
-### 3.1.3 En nu dan de Dockerfile
+### 4.1.3 En nu dan de Dockerfile
 Een Dockerfile zijn instructies voor het bouwen van de Docker Image. In een Dockerfile staat er dus eigenlijk wat je in die doos moet stoppen om de app draaiende te krijgen.
 
 Je kan het zo een beetje visualiseren:
 ![0_CP98BIIBgMG2K3u5](https://github.com/user-attachments/assets/1cb77f09-29ca-40fb-b75f-e13f8829c4bf)
 
-## 3.2 Hoe ziet een Dockerfile eruit?
+## 4.2 Hoe ziet een Dockerfile eruit?
 ![441759242-f6d0d69a-629e-47b9-b3e6-bdf81afd81b0](https://github.com/user-attachments/assets/63c6f9a6-fb71-4bfd-a315-9fd10d1a1f24)
 
 `_FROM node:20_`
@@ -93,5 +93,5 @@ Kopieert de rest van de bestanden die je nodig hebt naar de container.
 `CMD ["node", "index.js"]`
 Dit geeft het commando aan dat moet uitgevoerd moet worden wanneer de container start. Hier gebruiken we index.js.
 
-# 4. Docker Compose
-## 4.1
+# 5. Docker Compose
+## 5.1
