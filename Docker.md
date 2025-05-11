@@ -76,15 +76,22 @@ Je kan het zo een beetje visualiseren:
 ![441759242-f6d0d69a-629e-47b9-b3e6-bdf81afd81b0](https://github.com/user-attachments/assets/63c6f9a6-fb71-4bfd-a315-9fd10d1a1f24)
 
 `_FROM node:20_`
+Bepaalt de basis image. Hier gebruiken we Node.js 20. Dit bevat wat je nodig hebt om een Node.js app te draaien.
 
 `WORKDIR /app`
+Dit stelt de werk directory in de container in op '/app'.
 
 `COPY package.json ./`
+Dit zorgt ervoor dat package.json naar de werk diractory wordt gekopieert.
+
+`RUN npm install`
+Dit voert 'npm install' uit zodat alle afhankelijkheden uit de package.json worden geïnstalleerd.
 
 `COPY . .`
+Kopieert de rest van de bestanden die je nodig hebt naar de container.
 
 `CMD ["node", "index.js"]`
-
+Dit geeft het commando aan dat moet uitgevoerd moet worden wanneer de container start. Hier gebruiken we index.js.
 
 # 4. Docker Compose
 ## 4.1
