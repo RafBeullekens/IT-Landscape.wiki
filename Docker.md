@@ -75,7 +75,7 @@ Je kan het zo een beetje visualiseren:
 ## 3.2 Hoe ziet een Dockerfile eruit?
 ![441759242-f6d0d69a-629e-47b9-b3e6-bdf81afd81b0](https://github.com/user-attachments/assets/63c6f9a6-fb71-4bfd-a315-9fd10d1a1f24)
 
-"FROM node:20"
+_FROM node:20_
 
 
 # 4. Docker Compose
