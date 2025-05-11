@@ -72,5 +72,9 @@ Een Dockerfile zijn instructies voor het bouwen van de Docker Image. In een Dock
 Je kan het zo een beetje visualiseren:
 ![0_CP98BIIBgMG2K3u5](https://github.com/user-attachments/assets/1cb77f09-29ca-40fb-b75f-e13f8829c4bf)
 
+## 3.2 Hoe ziet een Dockerfile eruit?
+![441759242-f6d0d69a-629e-47b9-b3e6-bdf81afd81b0](https://github.com/user-attachments/assets/63c6f9a6-fb71-4bfd-a315-9fd10d1a1f24)
+
+
 # 4. Docker Compose
 ## 4.1
