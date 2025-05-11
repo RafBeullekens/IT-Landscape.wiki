@@ -58,25 +58,25 @@ Nu ben je klaar met het installeren van Docker Desktop. Nu zou je normaal dit te
 Nu ben je helemaal klaar om Docker Commandos te leren.
 
 -----------------------------------------------------------------------------------------------------------
-`# 3. Basis commando's`
+# 3. Basis commando's
 Lorem
 
-`## 3.1 Docker build`
+## 3.1 `Docker build`
 Lorem
 
-`## 3.2 Docker run`
+## 3.2 `Docker run`
 Lorem
 
-`## 3.3 Docker stop`
+## 3.3 `Docker stop`
 Dit commando zal een container stoppen nadat je deze gestart hebt.
 
-`## 3.4 Docker start`
+## `3.4 Docker start`
 En dan gebruik je `Docker start` als je deze terug wilt opstarten.
 
-`## 3.5 Docker ps (-all)`
+## `3.5 Docker ps (-all)`
 Lorem
 
-`## 3.6 Docker rm`
+## `3.6 Docker rm`
 Lorem
 
 
