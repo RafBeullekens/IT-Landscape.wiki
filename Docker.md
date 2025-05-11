@@ -2,21 +2,21 @@
 
 # 1. Inleiding tot Docker
 
-## 1.1 Wat is Docker
+## 1.1. Wat is Docker
 Docker is een programma dat helpt om apps makkelijk en snel te laten draaien op verschillende computers.
 
 Dit doet Docker door middel van containers. Een container houdt alle bestanden en instellingen bij die een programma nodig heeft om te kunnen werken. 
 Dus wanneer iemand die Docker container download zullen ze alles wat ze nodig hebben voor de app werkende te krijgen in 1 file hebben.
 
 
-## 1.2 Waarom zou je Docker gebruiken?
+## 1.2. Waarom zou je Docker gebruiken?
 Docker maakt het veel makkelijker om jouw app met andere te delen. Niemand hoeft door een lange wiki pagina te lezen om jouw programma werkende te krijgen! Het bespaart de gebruiker veel tijd uit omdat jij Docker gebruikt.
 
 Maar ook voor developers is het handig. Als je als teeam ergens aan moet werken dan zorgt Docker ervoor dat je allemaal met dezelfde setup werkt.
 
 Om een lang verhaal kort te maken, Docker helpt om sneller, efficienter en betrouwbaarder apps te maken, gebruiken en delen.
 
-## 1.3 De historiek van Docker?
+## 1.3. De historiek van Docker?
 Docker is ontstaan in 2013 bij een bedrijf genaamd DotCloud. DotCloud was eigenlijk een bedrijf dat cloud diensten aanbood, maar veel van hun klanten bleken hetzelfde probleem te hebben, apps werkten misschien wel op hun computer maar niet op een andere.
 Om dit probleem op te lossen kwam DotCloud met Docker.
 
@@ -27,7 +27,7 @@ In 2013 lanceerde ze officieel Docker 1.0. Docker werd snel heel populair onder 
 
 
 # 2. Docker installeren
-## Download Docker Desktop
+## 2.1. Download Docker Desktop
 Via deze [link](https://www.docker.com/products/docker-desktop/) kom je op de download pagina voor Docker Desktop.
 Ga naar de "Download Docker Desktop" knop en kies de optie voor jouw bestuuringssysteem.
 
@@ -57,20 +57,20 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 -----------------------------------------------------------------------------------------------------------
 
 # 3. Dockerfile
-## 3.1 Wat is een Dockerfile?
+## 3.1. Wat is een Dockerfile?
 Voordat ik uitleg wat een Dockerfile is zal ik eerst 2 andere concepten uitleggen (zeer kort), een Docker Image en een Docker Container. Het lijkt veel maar het is redelijk simpel.
 
-### 3.1.1 Docker Image
+### 3.1.1. Docker Image
 Een Docker Image is een pakket waar alles in zit om een specifieke applicatie draaiende te krijgen op elk apparaat. Je kan het zien als een doos op je computer waar alles in zit om een app te kunnen draaien, zoals de app zelf, libraries en instellingen."
 
-### 3.1.2 Docker Container
+### 3.1.2. Docker Container
 Een Docker Container is eigenlijk een draaiende Docker Image. Het is alsof je de doos hebt geopend en nu de app die erin zat op hebt gestart in de doos. Je hoeft dus niets extra te downloaden of instellingen te veranderen, want het gebruikt alles wat er in de Image zit.
 
-### 3.1.3 En nu dan de Dockerfile
+### 3.1.3. En nu dan de Dockerfile
 Een Dockerfile zijn instructies voor het bouwen van de Docker Image. In een Dockerfile staat er dus eigenlijk wat je in die doos moet stoppen om de app draaiende te krijgen.
 
 Je kan het zo een beetje visualiseren:
 ![0_CP98BIIBgMG2K3u5](https://github.com/user-attachments/assets/1cb77f09-29ca-40fb-b75f-e13f8829c4bf)
 
 # 4. Docker Compose
-## 
+## 4.1
