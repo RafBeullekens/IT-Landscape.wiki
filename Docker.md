@@ -77,6 +77,14 @@ Je kan het zo een beetje visualiseren:
 
 `_FROM node:20_`
 
+`WORKDIR /app`
+
+`COPY package.json ./`
+
+`COPY . .`
+
+`CMD ["node", "index.js"]`
+
 
 # 4. Docker Compose
 ## 4.1
