@@ -53,7 +53,9 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 
 ![Screenshot 2025-04-02 235116](https://github.com/user-attachments/assets/38f49cb4-5125-4379-9b11-08cd8e647fae)
 
-
+-----------------------------------------------------------------------------------------------------------
+# 3. Basis commandos
+## 3.1 Essentiële Dockercommando's
 -----------------------------------------------------------------------------------------------------------
 
 # 4. Dockerfile
@@ -92,6 +94,8 @@ Kopieert de rest van de bestanden die je nodig hebt naar de container.
 
 `CMD ["node", "index.js"]`
 Dit geeft het commando aan dat moet uitgevoerd moet worden wanneer de container start. Hier gebruiken we index.js.
+
+-----------------------------------------------------------------------------------------------------------
 
 # 5. Docker Compose
 ## 5.1
