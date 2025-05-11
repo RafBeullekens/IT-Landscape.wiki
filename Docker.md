@@ -59,7 +59,7 @@ Nu ben je helemaal klaar om Docker Commandos te leren.
 
 -----------------------------------------------------------------------------------------------------------
 # 3. Basis commando's
-Lorem
+Hier leer je wat basis commando's, wat ze doen en hoe we eruit zullen zien.
 
 ## 3.1 `Docker build`
 Lorem
