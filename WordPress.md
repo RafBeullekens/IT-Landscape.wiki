@@ -16,5 +16,7 @@ Meer dan 40% van alle websites ter wereld gebruikt WordPress, als dat je niet ov
 ## 1.3 De historiek van WordPress
 WordPress werd gemaakt in 2003 door Matt Mullenweg en Mike Little. WordPress begon als een blogplatform genaamd 'b2/cafelog'.
 
-Ze hebben hier verder op gebouwd om bloggen makkelijker te maken. 
+Ze hebben hier verder op gebouwd om bloggen makkelijker te maken dat uiteindelijk WordPress werd.
+
+In 2010 werd WordPress overgedragen aan de WordPress Foundation. Zo zou Wordpress altijd gratis en open source blijven. 
 
