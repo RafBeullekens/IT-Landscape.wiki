@@ -1,5 +1,5 @@
 # 1. Inleiding tot WordPress
-## Wat is WordPress
+## 1.1 Wat is WordPress
 WordtPress is een programma waarmee je gemakkelijk websites kunt maken en beheren zonder dat je hoeft te kunnen programmeren.
 
 WordPress is een CMS (Content Management Systeem). En een CMS is dus een tool voor het maken van websites zonder zelf code te hoeven schrijven.
