@@ -20,3 +20,15 @@ Ze hebben hier verder op gebouwd om bloggen makkelijker te maken dat uiteindelij
 
 In 2010 werd WordPress overgedragen aan de WordPress Foundation. Zo zou Wordpress altijd gratis en open source blijven. 
 
+-----------------------------------------------------------------------
+
+# 2. Opstart Instructies
+## 2.1 WordPress installeren
+Ga naar de officiële website van WordPress om WordPress te downloaden.  
+Of klik op deze [link naar de website](https://nl-be.wordpress.org/download/).
+
+Klik vervolgens op "Download WordPress"
+![image](https://github.com/user-attachments/assets/223eb11f-c457-4d34-97c2-5958c3933abe)
+
+
+# 3. Je CV maken met WordPress
