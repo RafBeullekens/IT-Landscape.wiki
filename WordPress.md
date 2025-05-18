@@ -28,7 +28,15 @@ Ga naar de officiële website van WordPress om WordPress te downloaden.
 Of klik op deze [link naar de website](https://nl-be.wordpress.org/download/).
 
 Klik vervolgens op "Download WordPress"
-![image](https://github.com/user-attachments/assets/223eb11f-c457-4d34-97c2-5958c3933abe)
+![image](https://github.com/user-attachments/assets/223eb11f-c457-4d34-97c2-5958c3933abe)  
+
+Ga nu naar de folder waar je WordPress gedownload hebt en klik op "Extract here". (Zorg er zeker voor dat het mapje "wordpress" noemt).
+![WordPressZip](https://github.com/user-attachments/assets/8841a9cd-bc2d-4c75-b9a4-63b9fedc2fd1)
+
+
+Open deze folder in VS Code. Voeg nu de 'docker-compose.yml' file van het Docker hoofdstuk toe.
+
+![DockerComposeFileWordPress](https://github.com/user-attachments/assets/5d1f1dd3-fb53-4674-8927-e559abc18428)
 
 
 # 3. Je CV maken met WordPress
