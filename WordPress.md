@@ -35,8 +35,12 @@ Ga nu naar de folder waar je WordPress gedownload hebt en klik op "Extract here"
 
 
 Open deze folder in VS Code. Voeg nu de 'docker-compose.yml' file van het Docker hoofdstuk toe.
-
 ![DockerComposeFileWordPress](https://github.com/user-attachments/assets/5d1f1dd3-fb53-4674-8927-e559abc18428)
+
+Ga nu terug naar je CMD naar keuze, ik gebruik PowerShell. Navigeer nu naar de 'wordpress' folder.  
+Voer nu het commando ´docker-compose up -d´ uit. (´up´ start alle containers in de docker-compose.yml file).  
+
+![DockerComposeUp](https://github.com/user-attachments/assets/978e272a-52d2-450c-ac3e-c75bcf5d5535)
 
 
 # 3. Je CV maken met WordPress
