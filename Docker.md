@@ -86,6 +86,7 @@ En dan gebruik je `Docker start` als je deze terug wilt opstarten.
 Docker ps toont actieve containers. Als je `-all` toevoegt zie je ook gestopte containers.
 
 ## `3.6 Docker rm [container naam]`
+![DockerRM](https://github.com/user-attachments/assets/4ae0a54f-60fb-4593-a5a0-d4a85442459f)
 Dit zal de container die je mee geeft verwijderen. Deze moet wel gestopt zijn voordat je deze kan verwijderen.
 
 
