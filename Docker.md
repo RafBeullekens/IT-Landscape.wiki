@@ -61,23 +61,32 @@ Nu ben je helemaal klaar om Docker Commandos te leren.
 # 3. Basis commando's
 Hier leer je wat basis commando's, wat ze doen en hoe we eruit zullen zien.
 
-## 3.1 `Docker build`
-Lorem
+## 3.1 `Docker build -t [naam van je image] .`
+![DockerBuild](https://github.com/user-attachments/assets/6595d52a-e7e9-45f5-9c05-8a3b0a6e1772)
+Hiermee kan je van een Dockerfile een Docker Image bouwen.  
+- `-t`: Geeft de image een naam, die kun je daarna zelf kiezen.  
+- `.`: De locatie van de Dockerfile, in dit geval de huidige map.
 
-## 3.2 `Docker run`
-Lorem
+## 3.2 `Docker run -d -p 8000:80 [naam van je image]`
+![Dockerrun](https://github.com/user-attachments/assets/e99b9c08-196f-46a5-b8b1-df64f9b87ca2)
+Start een nieuwe container op basis van een image die jij kiest. De code die je terug krijgt is de Container ID.
+-`-d`: Dit staat voor "detatched mode", wat ervoor zorgt dat de container op de achtergrond draait.  
+-`p 80000:800`: Koppelt poort 80 aan poort 8000 van je computer waardoor je de container kan bereiken via "localhost:8000"  
 
-## 3.3 `Docker stop`
+## 3.3 `Docker stop [container naam]`
+![DockerStop](https://github.com/user-attachments/assets/9b6a90a1-c045-4ec2-a291-e314f3c713ee)
 Dit commando zal een container stoppen nadat je deze gestart hebt.
 
-## `3.4 Docker start`
+## `3.4 Docker start [container naam]`
+![DockerStart](https://github.com/user-attachments/assets/2484e556-7c6b-46cb-853a-60b2f784ff6c)
 En dan gebruik je `Docker start` als je deze terug wilt opstarten.
 
 ## `3.5 Docker ps (-all)`
-Lorem
+![DockerPS](https://github.com/user-attachments/assets/7f1ceeb8-09f7-4167-ae26-1aed25e03dc0)
+Docker ps toont actieve containers. Als je `-all` toevoegt zie je ook gestopte containers.
 
-## `3.6 Docker rm`
-Lorem
+## `3.6 Docker rm [container naam]`
+Dit zal de container die je mee geeft verwijderen. Deze moet wel gestopt zijn voordat je deze kan verwijderen.
 
 
 -----------------------------------------------------------------------------------------------------------
@@ -122,4 +131,32 @@ Dit geeft het commando aan dat moet uitgevoerd moet worden wanneer de container 
 -----------------------------------------------------------------------------------------------------------
 
 # 5. Docker Compose
-## 5.1
+## 5.1 Wat is Docker Compose?
+Docker Compose is een tool waarmee je meerdere Docker containers tegelijk kunt beheren via 1 .yml bestand.  
+In plaats van elke container apart op te starten zorgt Docker Compose ervoor dat verschillende services, zoals databanken en webservers, samenwerken en met elkaar kunnen verbinden.
+
+
+Net zoals bij een Docker Image zit hier alles in wat je nodig hebt om het op te starten.
+
+
+## 5.2 Docker Compose voorbeeld
+![Schermafbeelding 2025-05-18 153649](https://github.com/user-attachments/assets/3c30a873-b9d2-4a8a-b42c-6d1ae126c1de)
+
+`services`: Dit bevat alle containers die je wilt opstarten.  
+`wordpress`: Hier gebruik je de officiële WordPress image.  
+`ports`: Dit zal de container bereikbaar zijn via poort 8000.  
+`environment`: In environment vind je de databank inloggegevens.  
+`depends_on`: Zorgt ervoor dat MySQL eerst start.  
+
+
+`mysql`: Je gebruikt de MySQL database container (WordPress gebruikt MySQL).  
+`restart: always`: De container zal herstarten bij fouten.  
+
+
+`volumes`: Bewaart sommige data buiten de container voor veiligheid.
+
+
+
+
+
+
