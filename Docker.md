@@ -141,7 +141,7 @@ Net zoals bij een Docker Image zit hier alles in wat je nodig hebt om het op te 
 
 
 ## 5.2 Docker Compose voorbeeld
-![Schermafbeelding 2025-05-18 153649](https://github.com/user-attachments/assets/3c30a873-b9d2-4a8a-b42c-6d1ae126c1de)
+![DockerComposeFile](https://github.com/user-attachments/assets/f9a1c45b-c279-41a0-a630-b1cb884ae885)
 
 `services`: Dit bevat alle containers die je wilt opstarten.  
 `wordpress`: Hier gebruik je de officiële WordPress image.  
