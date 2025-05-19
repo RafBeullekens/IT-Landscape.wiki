@@ -24,19 +24,25 @@ In 2010 werd WordPress overgedragen aan de WordPress Foundation. Zo zou Wordpres
 
 # 2. Opstart Instructies
 ## 2.1 WordPress installeren
+### Download WordPress
 Ga naar de officiële website van WordPress om WordPress te downloaden.  
 Of klik op deze [link naar de website](https://nl-be.wordpress.org/download/).
 
 Klik vervolgens op "Download WordPress"
 ![image](https://github.com/user-attachments/assets/223eb11f-c457-4d34-97c2-5958c3933abe)  
 
+### Extract de zip file
+Wanneer WordPress gedownload is volg volgende stappen.  
 Ga nu naar de folder waar je WordPress gedownload hebt en klik op "Extract here". (Zorg er zeker voor dat het mapje "wordpress" noemt).
-![WordPressZip](https://github.com/user-attachments/assets/8841a9cd-bc2d-4c75-b9a4-63b9fedc2fd1)
+![WordPressZip](https://github.com/user-attachments/assets/8841a9cd-bc2d-4c75-b9a4-63b9fedc2fd1)  
 
-
+### Voeg een docker-compose.yml file toe
+Nu heb je een een WordPress mapje waar bijna alles in zit om WordPress te kunnen opstarten.  
 Open deze folder in VS Code. Voeg nu de 'docker-compose.yml' file van het Docker hoofdstuk toe.
-![DockerComposeFileWordPress](https://github.com/user-attachments/assets/5d1f1dd3-fb53-4674-8927-e559abc18428)
+![DockerComposeFileWordPress](https://github.com/user-attachments/assets/3d092972-f9ce-49e1-886a-af9b4b9e53d5)
 
+### Start de containers met `docker-compose -d`
+En ten slotte gebruiken we opnieuw de console om een Docker commando uit te voeren.  
 Ga nu terug naar je CMD naar keuze, ik gebruik PowerShell. Navigeer nu naar de 'wordpress' folder.  
 Voer nu het commando ´docker-compose up -d´ uit. (´up´ start alle containers in de docker-compose.yml file).  
 
