@@ -48,5 +48,19 @@ Voer nu het commando ´docker-compose up -d´ uit. (´up´ start alle containers
 
 ![DockerComposeUp](https://github.com/user-attachments/assets/978e272a-52d2-450c-ac3e-c75bcf5d5535)
 
+## 2.2 Beginnen met WordPress
+Surf nu naar ´http://localhost:8000´.  
+Kies je taal, ik zal voor Nederlands (België) kiezen. 
+![wordpressTaal](https://github.com/user-attachments/assets/824f16c8-fe3d-4f3c-b681-b41978eb6d29)  
 
-# 3. Je CV maken met WordPress
+
+Vul nu de velden in naar jouw keuze. Ik zal als voorbeeld een CV maken.  
+Wanneer je alles hebt ingevuld klik op 'WordPress installeren'.
+![WordPressSetup](https://github.com/user-attachments/assets/c0dbd29b-444b-4a1c-ae0c-afc5ee0e1cd7)
+
+
+Na dat je hebt ingelogd zal je helemaal klaar zijn om te beginnen aan je website!
+![WordPressKlaar](https://github.com/user-attachments/assets/50dfcee0-ced9-4b4b-a827-9c74c74244d7)
+
+
+# 3. Een CV maken met WordPress
