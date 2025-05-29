@@ -64,3 +64,15 @@ Na dat je hebt ingelogd zal je helemaal klaar zijn om te beginnen aan je website
 
 
 # 3. Een CV maken met WordPress
+Nu kan je eindelijk je eigen CV maken met WordPress. En hier zal ik stap per stap uitleggen hoe je dit zal doen.  
+### Klik op de "Pagina's" knop in de sidebar.  
+Hier zal je een overzicht van alle pagina's vinden.
+![Paginas](https://github.com/user-attachments/assets/36da0a32-e550-4b88-8dea-d7ea4d6f62ab)
+
+![PaginaToevoegen](https://github.com/user-attachments/assets/d45f1e51-fa7b-4a3f-b75d-537e1fb5bc79)
+
+### Klik op "Pagina toevoegen".  
+Je zal de optie krijgen om een patroon te kiezen. Ik kies hier voor het CV patroon maar je kan ook van 0 beginnen en zelf de layout van jouw website bepalen.  
+![Patronen](https://github.com/user-attachments/assets/c0de897b-9cc5-4286-a857-e4a99c8f98cf)
+
+
