@@ -64,16 +64,33 @@ Na dat je hebt ingelogd zal je helemaal klaar zijn om te beginnen aan je website
 
 
 # 3. Een CV maken met WordPress
+## 3.1 De CV pagina maken.
 Nu kan je eindelijk je eigen CV maken met WordPress. En hier zal ik stap per stap uitleggen hoe je dit zal doen.  
 ### Klik op de "Pagina's" knop in de sidebar.  
 Hier zal je een overzicht van alle pagina's vinden.  
 
-![Paginas](https://github.com/user-attachments/assets/36da0a32-e550-4b88-8dea-d7ea4d6f62ab) ![PaginaToevoegen](https://github.com/user-attachments/assets/d45f1e51-fa7b-4a3f-b75d-537e1fb5bc79)
-
-
+![Paginas](https://github.com/user-attachments/assets/36da0a32-e550-4b88-8dea-d7ea4d6f62ab) ![PaginaToevoegen](https://github.com/user-attachments/assets/d45f1e51-fa7b-4a3f-b75d-537e1fb5bc79)  
 
 ### Klik op "Pagina toevoegen".  
 Je zal de optie krijgen om een patroon te kiezen. Ik kies hier voor het CV patroon maar je kan ook van 0 beginnen en zelf de layout van jouw website bepalen.  
-![Patronen](https://github.com/user-attachments/assets/c0de897b-9cc5-4286-a857-e4a99c8f98cf)
+![Patronen](https://github.com/user-attachments/assets/c0de897b-9cc5-4286-a857-e4a99c8f98cf)  
+
+## 3.2 Jouw info toevoegen.  
+Je kan eindelijk aan je CV (of andere website) beginnen.  
+Wat je zal merken is dat WordPress je van alles laat veranderen om jouw website zo persoonlijk mogelijk te maken.
+### Titel aanpassen.  
+![Titel](https://github.com/user-attachments/assets/278a6e58-d4b9-490f-85af-901c07ddf3b0)
+
+### Foto's toevoegen.
+Je kan fotos toevoegen, aanpassen, vergroten/verkleinen.  
+Hier is een klein voorbeeld:
+![Afbeeldingg](https://github.com/user-attachments/assets/692a74e5-779e-4594-83fa-cb9de6de3ab7)
+
+### Links naar sociale media.
+Ook een link naar je LinkedIn, Instagram, ... kan je toevoegen.
+![Url](https://github.com/user-attachments/assets/f622d6a8-ead1-4933-94c4-aa00f48695a8)
+
+### En ten slotte een korte beschrijving.  
+![Naamloos](https://github.com/user-attachments/assets/205c5079-8869-404a-a389-d5016441d0bf)
 
 
