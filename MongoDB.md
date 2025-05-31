@@ -46,3 +46,16 @@ Dit doe je door PowerShell te openen en navigeren naar de folder waar je Docker 
 En vervolgens gebruik je `docker-compose up -d` om alles op te starten.  
 ![S2](https://github.com/user-attachments/assets/91d8acf9-9159-4dd5-8f99-ad8445e2d3a1)
 
+## 2.3 Basis beheer acties voor MongoDB
+### Een back-up maken.
+`docker exec -it mongodb mongodump --out=/data/backup`  
+
+### Een back-up eruit halen
+`docker cp mongodb:/data/backup ./backup`  
+
+### Data bekijken.
+Zoals je gezien hebt toen we de Docker Compose file hebben gemaakt stond er "volumes: mongodb_data:/data/db".  
+Met het volgende commando kan je deze data checken:  
+`docker volume inspect mongodb_data`
+
+
