@@ -1,4 +1,7 @@
-<img src="URL-van-je-afbeelding" alt="beschrijving" width="400" align="center"/>
+<p align="center">
+  <img src="https://www.opc-router.de/wp-content/uploads/2021/03/mongodb_thumbnail.png" alt="" width="400"/>
+</p>
+
 
 # 1. Inleiding tot MongoDB
 
