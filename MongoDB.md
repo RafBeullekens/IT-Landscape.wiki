@@ -21,3 +21,7 @@ In 2013 veranderde 10gen zijnn naam officieel naar MongoDB Inc.
 - Mobiele apps
 - Content Management Systemen, zoals WordPress
 
+# 2 Installatie met Docker en Docker Compose
+Begin met het maken van een ´docker-compose.yml´ file.  
+Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.  
+![S1](https://github.com/user-attachments/assets/44ef966b-3982-474e-9e4e-c5eb1883041a)
