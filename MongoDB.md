@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="![mongodb_thumbnail (1)](https://github.com/user-attachments/assets/0b7e85ec-0a2c-4168-af97-9ab712d7f936)" alt="beschrijving" width="400"/>
+  ![mongodb_thumbnail (1)](https://github.com/user-attachments/assets/0b7e85ec-0a2c-4168-af97-9ab712d7f936)
 </p>
 
 # 1. Inleiding tot MongoDB
