@@ -1,3 +1,5 @@
+![van-ons-wordpress-development-amsterdam-wordpress-logo](https://github.com/user-attachments/assets/bef81b54-a9b0-4297-a433-2f6799e4fd58)
+
 # 1. Inleiding tot WordPress
 ## 1.1 Wat is WordPress
 WordtPress is een programma waarmee je gemakkelijk websites kunt maken en beheren zonder dat je hoeft te kunnen programmeren.
