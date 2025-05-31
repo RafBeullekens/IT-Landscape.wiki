@@ -6,7 +6,7 @@ MongoDB is een NoSQL-database, dus het gebruikt geen tabellen maar in plaats daa
 
 ## 1.2 Waarom zou je MongoDB gebruiken?
 MongoDB is ideaal als je werkt aan moderne apps die veel data verwerken.
-Voor developers is het fijn omdat je snel dingen kunt opslaan zonder je druk te maken over strenge regels en structuren zoals in SQL databanken. Ook kan MongoDB makkelijk meegroeien als je app meer gebruikers krijgt.
+Voor developers is het fijn omdat je snel dingen kunt opslaan zonder je druk te maken over regels en structuren zoals in SQL databanken. Ook kan MongoDB makkelijk meegroeien als je app meer gebruikers krijgt.
 
 ## 1.3 De historiek van MongoDB?
 MongoDB werd in 2009 ontwikkeld door 10gen. Ze zagen dat veel bedrijven moeite hadden met het opslaan van grote hoeveelheden data op de traditionele manier met SQL.
@@ -15,4 +15,9 @@ Daarom hebben ze een eigen database gebouwd die flexibeler is en met documenten 
 
 In 2013 veranderde 10gen zijnn naam officieel naar MongoDB Inc.
 
+## 1.4 Prakische toepassingen
+- Realtime analytics, zoals een dashboard.
+- Online webshops
+- Mobiele apps
+- Content Management Systemen, zoals WordPress
 
