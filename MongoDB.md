@@ -22,6 +22,14 @@ In 2013 veranderde 10gen zijnn naam officieel naar MongoDB Inc.
 - Content Management Systemen, zoals WordPress
 
 # 2 Installatie met Docker en Docker Compose
-Begin met het maken van een ´docker-compose.yml´ file.  
+Begin met het maken van een `docker-compose.yml` file.  
 Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.  
-![S1](https://github.com/user-attachments/assets/44ef966b-3982-474e-9e4e-c5eb1883041a)
+![S1](https://github.com/user-attachments/assets/44ef966b-3982-474e-9e4e-c5eb1883041a)  
+
+### Korte uitleg over de file  
+`image: mongo`: Dit zal de officiële Docker image van MongoDB gebruiken.  
+`container_name`: Naam van de container. Deze kan je zelf kiezen.  
+`ports: 27017:27017`: Hierdoor kan je via je browser naar `localhost:27017` surfen. 27017 is de standaard poort van MongoDB maar je kan zelf een poort kiezen zolang deze vrij is.  
+`volumes: mongodb_data:/data/db`: Dit zal er voor zorgen dat je data opgeslagen blijft zelfs als de container sluit.  
+`enviromnent`: Stelt de gebruikersnaam en wachtwoord in bij de opstart.   
+`ME_CONFIG_MONGODB_SERVER: mongodb`: Hier wordt Mongo Express gekoppelt aan de MongoDB container.  
