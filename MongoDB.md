@@ -22,6 +22,7 @@ In 2013 veranderde 10gen zijnn naam officieel naar MongoDB Inc.
 - Content Management Systemen, zoals WordPress
 
 # 2 Installatie met Docker en Docker Compose
+## 2.1 Docker Compose file maken
 Begin met het maken van een `docker-compose.yml` file.  
 Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.  
 ![S1](https://github.com/user-attachments/assets/44ef966b-3982-474e-9e4e-c5eb1883041a)  
@@ -39,3 +40,6 @@ Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.
 
 `ME_CONFIG_MONGODB_SERVER: mongodb`: Hier wordt Mongo Express gekoppelt aan de MongoDB container.  
 
+## 2.2 De containers opstarten
+Wanneer je Docker Compose file klaar is kan je ze opstarten.  
+Dit doe je door naar je CMD
