@@ -1,9 +1,6 @@
-
-
-![mongodb_thumbnail (1)](https://github.com/user-attachments/assets/e9f46229-b124-4719-bed1-8a4829c467ae)
-
-
-
+<p align="center">
+  <img src="https://www.opc-router.de/wp-content/uploads/2021/03/mongodb_thumbnail.png" alt="" width="400"/>
+</p>
 
 # 1. Inleiding tot MongoDB
 
