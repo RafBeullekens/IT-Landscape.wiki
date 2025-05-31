@@ -1,6 +1,6 @@
 
-![Uploading mongodb_thumbnail (1).jpg…]()
 
+![mongodb_thumbnail (1)](https://github.com/user-attachments/assets/e9f46229-b124-4719-bed1-8a4829c467ae)
 
 
 
