@@ -44,4 +44,5 @@ Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.
 Wanneer je Docker Compose file klaar is kan je ze opstarten.  
 Dit doe je door PowerShell te openen en navigeren naar de folder waar je Docker Compose file in zit.  
 En vervolgens gebruik je `docker-compose up -d` om alles op te starten.  
+![S2](https://github.com/user-attachments/assets/91d8acf9-9159-4dd5-8f99-ad8445e2d3a1)
 
