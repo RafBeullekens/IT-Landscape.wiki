@@ -42,4 +42,6 @@ Ik heb een basis voorbeeld file gemaakt die je makkelijk kan overnemen.
 
 ## 2.2 De containers opstarten
 Wanneer je Docker Compose file klaar is kan je ze opstarten.  
-Dit doe je door naar je CMD
+Dit doe je door PowerShell te openen en navigeren naar de folder waar je Docker Compose file in zit.  
+En vervolgens gebruik je `docker-compose up -d` om alles op te starten.  
+
