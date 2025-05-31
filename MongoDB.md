@@ -58,4 +58,20 @@ Zoals je gezien hebt toen we de Docker Compose file hebben gemaakt stond er "vol
 Met het volgende commando kan je deze data checken:  
 `docker volume inspect mongodb_data`
 
+## 2.4 Beheer software  
+In onze Docker Compose file gebruiken we MongoDB Express.  
+Mongo Express is een eenvoudige webinterface voor het beheren van MongoDB. Je kunt ermee databases bekijken, documenten bewerken en collecties beheren zonder de command-line te gebruiken. Het draait in een aparte container en maakt verbinding met MongoDB.
+
+### 2.4.1 MongoDB Express gebruiken
+In de Docker Compose file hebben we de poort '8081' gebruikt. Dus om MongoDB Express te gebruiken surf je naar `http://localhost:8081/`  
+Wanneer je dit doet zal je moeten inloggen, deze gegevens staan ook in de Docker Compose file.  
+![S4](https://github.com/user-attachments/assets/624b26a3-f0b4-4a4e-8d17-6efe6426ec06)
+
+
+### 2.4.2 Een nieuwe databank maken
+Nu dat je bent ingelogd krijg je de interface van MongoDB Express te zien.  
+Nu kan je bijvoorbeeld een databank maken zonder commando's nodig te hebben.  
+
+Kies de naam van je databank, dan klik op "+ Create Database"
+![S6](https://github.com/user-attachments/assets/449929f9-4f69-486f-91a6-e733b1deb0f1)
 
