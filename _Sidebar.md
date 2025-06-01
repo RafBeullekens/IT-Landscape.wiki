@@ -14,7 +14,11 @@
 --------------------
 
 # [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)
+### [1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB#1-inleiding-tot-mongodb)
+### [2. Installatie met Docker en Docker Compose](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB#2-installatie-met-docker-en-docker-compose)
+
 --------------------
 
 # [CICD](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD)
+### [1. Inleiding]( Installatie met Docker en Docker Compose)
 
