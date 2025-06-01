@@ -8,6 +8,10 @@
 ### [5. Docker Compose](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#5-docker-compose)
 --------------------
 # [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)
+--------------------
+
 # [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)
+--------------------
+
 # [CICD](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD)
 
