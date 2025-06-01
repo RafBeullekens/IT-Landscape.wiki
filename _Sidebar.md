@@ -8,9 +8,9 @@
 ### [5. Docker Compose](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#5-docker-compose)
 --------------------
 # [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)
-[1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#1-inleiding-tot-wordpress)
-[2. Opstart Instructies](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#2-opstart-instructies)
-[3. Een CV maken met WordPress](Opstart Instructies)
+### [1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#1-inleiding-tot-wordpress)
+### [2. Opstart Instructies](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#2-opstart-instructies)
+### [3. Een CV maken met WordPress](Opstart Instructies)
 --------------------
 
 # [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)
