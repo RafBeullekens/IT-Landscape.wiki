@@ -4,6 +4,8 @@
 ### [1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#1-inleiding-tot-docker)
 ### [2. Docker Installeren](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#2-docker-installeren)
 ### [3. Docker Basiscommando's](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#3-basis-commandos)
+### [4. Docker File](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#4-dockerfile)
+### [5. Docker Compose](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker#5-docker-compose)
 --------------------
 # [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)
 # [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)
