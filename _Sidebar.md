@@ -20,5 +20,5 @@
 --------------------
 
 # [CICD](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD)
-### [1. Inleiding]( Installatie met Docker en Docker Compose)
+### [1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD#1-inleiding-tot-docker)
 
