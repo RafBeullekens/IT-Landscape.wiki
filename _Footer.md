@@ -1,3 +1,3 @@
-[Docker Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker)   |   [WordPress Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)   |   [MongoDB Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)   |   [CICD:](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD)
+[Docker Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/Docker)   |   [WordPress Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)   |   [MongoDB Wiki](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)   |   [CICD](https://github.com/RafBeullekens/IT-Landscape/wiki/CICD)
 
 
