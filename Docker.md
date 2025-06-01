@@ -52,7 +52,7 @@ Accepteer de voorwaarden, en kies voor de aanbevolen instellingen.
 ![Screenshot 2025-04-02 235036](https://github.com/user-attachments/assets/46586e88-7f54-4b66-9e72-0a3fb3891ab5)
 
 ![Screenshot 2025-04-02 235116](https://github.com/user-attachments/assets/38f49cb4-5125-4379-9b11-08cd8e647fae)
-# 2.2 Docker Desktop
+## 2.2 Docker Desktop
 Nu ben je klaar met het installeren van Docker Desktop. Nu zou je normaal dit te zien krijgen.
 ![image](https://github.com/user-attachments/assets/3aa44929-3277-4dd2-83cf-9baea1c0ec00)
 Nu ben je helemaal klaar om Docker Commandos te leren.
