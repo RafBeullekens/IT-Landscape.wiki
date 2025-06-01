@@ -10,7 +10,7 @@
 # [WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress)
 ### [1. Inleiding](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#1-inleiding-tot-wordpress)
 ### [2. Opstart Instructies](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#2-opstart-instructies)
-### [3. Een CV maken met WordPress](Opstart Instructies)
+### [3. Een CV maken met WordPress](https://github.com/RafBeullekens/IT-Landscape/wiki/WordPress#3-een-cv-maken-met-wordpress)
 --------------------
 
 # [MongoDB](https://github.com/RafBeullekens/IT-Landscape/wiki/MongoDB)
